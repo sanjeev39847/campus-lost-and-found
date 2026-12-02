@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep .env.example, ignore local secrets)
+.env
+server/.env
+client/.env
+
+# Production build & logs
+client/dist/
+npm-debug.log*
+
+# Local uploaded images (keep folder tracked via .gitkeep)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
